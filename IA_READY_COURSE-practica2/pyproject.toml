@@ -1,0 +1,22 @@
+[project]
+name = "ia-ready-course"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "jose.lloret",email = "joseluis.lloret@diverger.ai"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.128.0",
+    "uvicorn[standard] (>=0.40.0,<0.41.0)",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy (>=2.0.45,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "ia_ready_course", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
