@@ -20,6 +20,14 @@ En este repositorio encontrarás tres carpetas, una por cada prueba disponible. 
 
 ---
 
+## 📂 Carpeta de Recursos del Hackathon
+
+Todos los materiales, documentación y recursos adicionales del hackathon están disponibles en la carpeta compartida de SharePoint:
+
+👉 [**Abrir carpeta de recursos en SharePoint**](https://diverger.sharepoint.com/sites/TEAM/Documentos%20compartidos/Forms/AllItems.aspx?id=%2Fsites%2FTEAM%2FDocumentos%20compartidos%2F%F0%9F%93%85%20Eventos%2F2026%2FHackatones%2F20260219%5FHackatonFebrero&p=true&ga=1)
+
+---
+
 ## 📜 Reglas del Hackathon
 
 Para que todo fluya de la mejor manera, por favor lee atentamente las siguientes reglas operativas:
